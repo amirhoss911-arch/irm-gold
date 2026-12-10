@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IRM GOLD</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    background: #000;
+    color: red;
+    font-family: Tahoma, sans-serif;
+    text-align: center;
+    padding: 30px 15px;
+}
+.container {
+    margin: 100px auto;
+    max-width: 400px;
+}
+h1 {
+    color: red;
+    text-shadow: 0 0 15px red;
+}
+button {
+    background: red;
+    color: black;
+    border: none;
+    padding: 14px 25px;
+    font-size: 17px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+}
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 20px 0;
+    background: #111;
+    color: white;
+    border: 1px solid red;
+    border-radius: 8px;
+    text-align: center;
+}
+#result {
+    display: none;
+    margin-top: 30px;
+    color: red;
+    font-size: 22px;
+    text-shadow: 0 0 10px red;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🔥 IRM GOLD 🔥</h1>
+
+<p>برای دریافت گلد IRM کلیک کنید</p>
+
+<button onclick="showInput()">دریافت گلد</button>
+
+<div id="inputBox" style="display:none">
+    <h3>آیدی اکانتتو وارد کن</h3>
+    <input id="account" type="text"
+    placeholder="ID Account">
+
+    <button onclick="hack()">ادامه</button>
+</div>
+
+<div id="result">
+    <h2>⚠️ SYSTEM HACKED ⚠️</h2>
+    <p>اکانت شما هک شد</p>
+    <p>دیگه با اکانتت بای بای کن</p>
+</div>
+
+</div>
+
+<script>
+function showInput() {
+    document.getElementById("inputBox").style.display = "block";
+}
+
+function hack() {
+    let id = document.getElementById("account").value;
+
+    if(id.trim() === "") {
+        alert("اول یه آیدی وارد کن!");
+        return;
+    }
+
+    document.getElementById("inputBox").style.display = "none";
+    document.getElementById("result").style.display = "block";
+}
+</script>
+
+</body>
+</html>
